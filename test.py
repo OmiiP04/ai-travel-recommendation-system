@@ -47,5 +47,4 @@ similar_places = get_similar_places(
     place_name="taj mahal",
     top_n=5
 )
-
 print(similar_places)
