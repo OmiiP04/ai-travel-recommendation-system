@@ -21,9 +21,6 @@ df = calculate_score(
     budget_weight=0.1
 )
 
-
-
-
 # =========================
 # TOP RECOMMENDED PLACES
 # =========================
